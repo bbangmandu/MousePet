@@ -6,12 +6,23 @@
 //
 
 import SwiftUI
-import SwiftData
 
 @main
 struct MousePetApp: App {
 
+    let characterWindow: CharacterWindow
+    let controller: CharacterController
+
+    init() {
+        let window = CharacterWindow()
+
+        characterWindow = window
+        controller = CharacterController(window: window)
+    }
+
     var body: some Scene {
-        
+        Settings {
+            EmptyView()
+        }
     }
 }
